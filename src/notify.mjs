@@ -1,11 +1,11 @@
-// Posts state/changes.json to a Microsoft Teams channel as an Adaptive Card.
-// Works with a Teams "Workflows" (Power Automate) webhook ("Post to a channel
-// when a webhook request is received") and with legacy Incoming Webhooks.
+// Turns state/changes.json into a notification.
+//  - Email (primary): writes out/email.html and, on GitHub Actions, sets the step
+//    outputs send=true + subject; the workflow's send-mail step delivers it over SMTP.
+//  - Teams (optional): posts an Adaptive Card when TEAMS_WEBHOOK_URL is set.
 //
-//   TEAMS_WEBHOOK_URL=… node src/notify.mjs      # send
-//   node src/notify.mjs                          # no URL: print the card (dry run)
-//   node src/notify.mjs --test                   # send a test card
-import { readFile } from 'node:fs/promises';
+//   node src/notify.mjs          # prepare notification for the latest changes
+//   node src/notify.mjs --test   # prepare a test notification
+import { readFile, writeFile, appendFile, mkdir } from 'node:fs/promises';
 import { ROOT } from './sheet.mjs';
 
 const WEBHOOK = process.env.TEAMS_WEBHOOK_URL;
@@ -61,15 +61,34 @@ const card = {
 };
 const payload = { type: 'message', attachments: [{ contentType: 'application/vnd.microsoft.card.adaptive', contentUrl: null, content: card }] };
 
+// ---- Email: write subject + HTML body; the workflow's send-mail step delivers it ----
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1">$1</a>');
+const links = [REPORT_URL && `<a href="${REPORT_URL}">Full inventory</a>`, RUN_URL && `<a href="${RUN_URL}">Run log</a>`].filter(Boolean).join(' · ');
+const html = `<!doctype html><html><body style="font-family:Segoe UI,Arial,sans-serif;font-size:14px;color:#222">
+<h2 style="margin:0 0 4px">${esc(title)}</h2>
+<p style="color:#777;margin:0 0 16px">Market watch run ${generatedAt}</p>
+<ul>${facts.map((f) => `<li style="margin-bottom:6px">${md(f)}</li>`).join('')}</ul>
+${links ? `<p>${links}</p>` : ''}
+<p style="color:#999;font-size:12px">Sent by market-watch (GitHub Actions). Scope: Countries sheet, Experience = Catalog + Care.</p>
+</body></html>`;
+await mkdir(`${ROOT}out`, { recursive: true });
+await writeFile(`${ROOT}out/email.html`, html);
+const subject = `[market-watch] ${title}`;
+if (process.env.GITHUB_OUTPUT) {
+  await appendFile(process.env.GITHUB_OUTPUT, `send=true\nsubject=${subject.replace(/\n/g, ' ')}\n`);
+}
+console.log(`Email prepared: "${subject}" (${facts.length} item(s)) → out/email.html`);
+
+// ---- Teams (optional) ----
 if (!WEBHOOK) {
-  console.log('TEAMS_WEBHOOK_URL not set; dry run. Card:');
-  console.log(JSON.stringify(payload, null, 2));
+  if (!process.env.GITHUB_ACTIONS) console.log('TEAMS_WEBHOOK_URL not set; Teams skipped.');
   process.exit(0);
 }
-
 const res = await fetch(WEBHOOK, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
 if (!res.ok) {
-  console.error(`Teams webhook failed: HTTP ${res.status} ${await res.text().catch(() => '')}`);
-  process.exit(1);
+  // Email is the primary channel; a Teams failure is a warning only.
+  console.warn(`::warning::Teams webhook failed: HTTP ${res.status} ${await res.text().catch(() => '')}`);
+} else {
+  console.log(`Sent ${facts.length} change(s) to Teams.`);
 }
-console.log(`Sent ${facts.length} change(s) to Teams.`);

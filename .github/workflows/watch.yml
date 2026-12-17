@@ -1,0 +1,57 @@
+name: market-watch
+
+on:
+  schedule:
+    - cron: '0 6 * * *'   # daily 06:00 UTC
+  workflow_dispatch:
+    inputs:
+      test_notification:
+        description: 'Send a test card to Teams instead of checking'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Send test card
+        if: ${{ inputs.test_notification }}
+        env:
+          TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
+        run: node src/notify.mjs --test
+
+      - name: Check markets
+        if: ${{ !inputs.test_notification }}
+        run: node src/check.mjs
+
+      - name: Notify Teams
+        if: ${{ !inputs.test_notification }}
+        env:
+          TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
+        run: node src/notify.mjs
+
+      - name: Commit state
+        if: ${{ !inputs.test_notification }}
+        run: |
+          git config user.name 'market-watch[bot]'
+          git config user.email 'market-watch@users.noreply.github.com'
+          # Commit only when something changed, so the history is a clean log of market flips.
+          changes=$(node -p "require('./state/changes.json').changes.length")
+          if [ "$changes" = "0" ]; then echo 'No changes'; exit 0; fi
+          git add state reports config
+          git commit -m "market-watch: ${changes} change(s) $(date -u +%Y-%m-%d)"
+          git push

@@ -1,0 +1,2423 @@
+{
+  "generatedAt": "2026-12-17T10:07:05.526Z",
+  "robotsOk": true,
+  "markets": {
+    "en_IE": {
+      "locale": "en_IE",
+      "country": "Ireland",
+      "code": "IE",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.ie",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ie/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.ie/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ie/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ie/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ie/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ie/c-m-ho/climate-care/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ie/c-m-ho/climate-care/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ie/c-p/HI444_23/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.ie/c-p/HI444_23/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ie/c-p/HI414_23/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.ie/c-p/HI414_23/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "az_AZ": {
+      "locale": "az_AZ",
+      "country": "Azerbaijan",
+      "code": "AZ",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.az",
+      "status": "staged",
+      "legacyStatus": "no-probes",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/az/az",
+        "sitemapEntries": 0,
+        "robotsDisallowed": true,
+        "robotsSitemapListed": false,
+        "live": false
+      },
+      "target": null,
+      "probes": []
+    },
+    "ka_GE": {
+      "locale": "ka_GE",
+      "country": "Georgia",
+      "code": "GE",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.ge",
+      "status": "staged",
+      "legacyStatus": "no-probes",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ge/ka",
+        "sitemapEntries": 0,
+        "robotsDisallowed": true,
+        "robotsSitemapListed": false,
+        "live": false
+      },
+      "target": null,
+      "probes": []
+    },
+    "ru_UZ": {
+      "locale": "ru_UZ",
+      "country": "Uzbekistan",
+      "code": "UZ",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.uz",
+      "status": "staged",
+      "legacyStatus": "no-probes",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/uz/ru",
+        "sitemapEntries": 0,
+        "robotsDisallowed": true,
+        "robotsSitemapListed": false,
+        "live": false
+      },
+      "target": null,
+      "probes": []
+    },
+    "hy_AM": {
+      "locale": "hy_AM",
+      "country": "Armenia",
+      "code": "AM",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.am",
+      "status": "staged",
+      "legacyStatus": "no-probes",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/am/hy",
+        "sitemapEntries": 0,
+        "robotsDisallowed": true,
+        "robotsSitemapListed": false,
+        "live": false
+      },
+      "target": null,
+      "probes": []
+    },
+    "ru_KZ": {
+      "locale": "ru_KZ",
+      "country": "Kazakhstan",
+      "code": "KZ",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.kz.philips.com",
+      "status": "staged",
+      "legacyStatus": "no-probes",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/kz/ru",
+        "sitemapEntries": 0,
+        "robotsDisallowed": true,
+        "robotsSitemapListed": false,
+        "live": false
+      },
+      "target": null,
+      "probes": []
+    },
+    "pt_BR": {
+      "locale": "pt_BR",
+      "country": "Brazil",
+      "code": "BR",
+      "platform": "Local D2C",
+      "control": false,
+      "legacyHost": "www.philips.com.br",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/br/pt",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.br/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.br/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.br/c-m-ho/cofres/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.br/c-m-ho/cofres/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.br/c-m-ho/cozinhar/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.br/c-m-ho/cozinhar/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.br/c-p/10001261/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.br/c-p/10001261/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.br/c-p/10000243/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.br/c-p/10000243/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "es_MX": {
+      "locale": "es_MX",
+      "country": "Mexico",
+      "code": "MX",
+      "platform": "Local D2C",
+      "control": false,
+      "legacyHost": "www.philips.com.mx",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/mx/es",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.mx/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.mx/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.mx/c-m-ho/cocina/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.mx/c-m-ho/cocina/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.mx/c-m-ho/planchado/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.mx/c-m-ho/planchado/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.mx/c-p/HD7524_16/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.mx/c-p/HD7524_16/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.mx/c-p/HR2054_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.mx/c-p/HR2054_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "es_CL": {
+      "locale": "es_CL",
+      "country": "Chile",
+      "code": "CL",
+      "platform": "Local D2C",
+      "control": false,
+      "legacyHost": "www.philips.cl",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/cl/es",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.cl/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.cl/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.cl/c-m-ho/pavas/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.cl/c-m-ho/pavas/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.cl/c-m-ho/cocina/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.cl/c-m-ho/cocina/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.cl/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.cl/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.cl/c-p/HI205_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.cl/c-p/HI205_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "es_AR": {
+      "locale": "es_AR",
+      "country": "Argentina",
+      "code": "AR",
+      "platform": "Local D2C",
+      "control": false,
+      "legacyHost": "www.philips.com.ar",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ar/es",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.ar/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ar/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.ar/c-m-ho/pavas/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ar/c-m-ho/pavas/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.ar/c-m-ho/cocina/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ar/c-m-ho/cocina/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.ar/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ar/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.ar/c-p/HI215_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ar/c-p/HI215_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "es_PE": {
+      "locale": "es_PE",
+      "country": "Peru",
+      "code": "PE",
+      "platform": "Local D2C",
+      "control": false,
+      "legacyHost": "www.philips.com.pe",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/pe/es",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.pe/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pe/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.pe/c-m-ho/cocina/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pe/c-m-ho/cocina/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.pe/c-m-ho/planchado/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pe/c-m-ho/planchado/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.pe/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pe/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.pe/c-p/HI205_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pe/c-p/HI205_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "es_UY": {
+      "locale": "es_UY",
+      "country": "Uruguay",
+      "code": "UY",
+      "platform": "Local D2C",
+      "control": false,
+      "legacyHost": "www.philips.com.uy",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/uy/es",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.uy/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.uy/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.uy/c-m-ho/coccion/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.uy/c-m-ho/coccion/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.uy/c-m-ho/planchado/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.uy/c-m-ho/planchado/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.uy/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.uy/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.uy/c-p/HI215_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.uy/c-p/HI215_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "es_PA": {
+      "locale": "es_PA",
+      "country": "Panama",
+      "code": "PA",
+      "platform": "Local D2C",
+      "control": false,
+      "legacyHost": "www.centralamerica.philips.com",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/pa/es",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.centralamerica.philips.com/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.centralamerica.philips.com/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.centralamerica.philips.com/c-m-ho/cocina/latest",
+          "status": 200,
+          "finalUrl": "https://www.centralamerica.philips.com/c-m-ho/cocina/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.centralamerica.philips.com/c-m-ho/planchado/latest",
+          "status": 200,
+          "finalUrl": "https://www.centralamerica.philips.com/c-m-ho/planchado/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.centralamerica.philips.com/c-p/HD7444_11/-",
+          "status": 200,
+          "finalUrl": "https://www.centralamerica.philips.com/c-p/HD7444_11/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.centralamerica.philips.com/c-p/HR7774_93/-",
+          "status": 200,
+          "finalUrl": "https://www.centralamerica.philips.com/c-p/HR7774_93/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "es_CO": {
+      "locale": "es_CO",
+      "country": "Colombia",
+      "code": "CO",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.co",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/co/es",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.co/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.co/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.co/c-m-ho/cocina/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.co/c-m-ho/cocina/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.co/c-m-ho/planchado/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.co/c-m-ho/planchado/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.co/c-p/10001874/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.co/c-p/10001874/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.co/c-p/10001872/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.co/c-p/10001872/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "el_GR": {
+      "locale": "el_GR",
+      "country": "Greece",
+      "code": "GR",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.gr",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/gr/el",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.gr/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.gr/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.gr/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.gr/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.gr/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.gr/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.gr/c-p/HI418_20/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.gr/c-p/HI418_20/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.gr/c-p/HI414_03/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.gr/c-p/HI414_03/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "he_IL": {
+      "locale": "he_IL",
+      "country": "Israel",
+      "code": "IL",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.il",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/il/he",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.il/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.il/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.il/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.il/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.il/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.il/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.il/c-p/HD7538_54/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.il/c-p/HD7538_54/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.il/c-p/HL5271_21/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.il/c-p/HL5271_21/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "pt_PT": {
+      "locale": "pt_PT",
+      "country": "Portugal",
+      "code": "PT",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.pt",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/pt/pt",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.pt/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.pt/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.pt/c-m-ho/jarros/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.pt/c-m-ho/jarros/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.pt/c-m-ho/cofres/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.pt/c-m-ho/cofres/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.pt/c-p/HI468_10/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.pt/c-p/HI468_10/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.pt/c-p/HI414_03/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.pt/c-p/HI414_03/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_CA": {
+      "locale": "en_CA",
+      "country": "Canada",
+      "code": "CA",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.ca",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ca/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.ca/c-m-ho/vacuum-cleaners-mops",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/c-m-ho/vacuum-cleaners-mops",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ca/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ca/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ca/c-p/10002684/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/c-p/10002684/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ca/c-p/10002745/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/c-p/10002745/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "fr_CA": {
+      "locale": "fr_CA",
+      "country": "Canada",
+      "code": "CA",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.ca",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ca/fr",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.ca/fr/c-m-ho/cafe/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/fr/c-m-ho/cafe/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ca/fr/c-m-ho/cuisson/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/fr/c-m-ho/cuisson/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ca/fr/c-m-ho/repassage/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/fr/c-m-ho/repassage/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ca/fr/c-p/10002684/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/fr/c-p/10002684/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ca/fr/c-p/10002745/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.ca/fr/c-p/10002745/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ko_KR": {
+      "locale": "ko_KR",
+      "country": "South Korea",
+      "code": "KR",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.kr",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/kr/ko",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.kr/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.kr/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.kr/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.kr/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.kr/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.kr/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.kr/c-p/HR6993_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.kr/c-p/HR6993_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.kr/c-p/HR6934_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.kr/c-p/HR6934_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ja_JP": {
+      "locale": "ja_JP",
+      "country": "Japan",
+      "code": "JP",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.jp",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/jp/ja",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.jp/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.jp/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.jp/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.jp/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.jp/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.jp/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.jp/c-p/10002680/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.jp/c-p/10002680/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.jp/c-p/10000007/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.jp/c-p/10000007/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_MY": {
+      "locale": "en_MY",
+      "country": "Malaysia",
+      "code": "MY",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.my",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/my/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.my/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.my/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.my/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.my/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.my/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.my/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.my/c-p/HI555_22/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.my/c-p/HI555_22/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.my/c-p/HI215_21/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.my/c-p/HI215_21/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_NZ": {
+      "locale": "en_NZ",
+      "country": "New Zealand",
+      "code": "NZ",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.nz",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/nz/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.nz/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.nz/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.nz/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.nz/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.nz/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.nz/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.nz/c-p/HI418_20/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.nz/c-p/HI418_20/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.nz/c-p/HI558_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.nz/c-p/HI558_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_PH": {
+      "locale": "en_PH",
+      "country": "Philippines",
+      "code": "PH",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.ph",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ph/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.ph/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ph/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.ph/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ph/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.ph/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ph/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.ph/c-p/HI569_12/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ph/c-p/HI569_12/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.ph/c-p/HI575_12/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.ph/c-p/HI575_12/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_PK": {
+      "locale": "en_PK",
+      "country": "Pakistan",
+      "code": "PK",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.pk",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/pk/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.pk/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pk/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.pk/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pk/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.pk/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pk/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.pk/c-p/HI206_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pk/c-p/HI206_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.pk/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.pk/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_ID": {
+      "locale": "en_ID",
+      "country": "Indonesia",
+      "code": "ID",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.id",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/id/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.id/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.id/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.id/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.id/c-p/HI518_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/c-p/HI518_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.id/c-p/HI569_12/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/c-p/HI569_12/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "id_ID": {
+      "locale": "id_ID",
+      "country": "Indonesia",
+      "code": "ID",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.id",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/id/id",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.id/id/c-m-ho/ac/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/id/c-m-ho/ac/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.id/id/c-m-ho/kopi/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/id/c-m-ho/kopi/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.id/id/c-m-ho/ketel/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/id/c-m-ho/ketel/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.id/id/c-p/HI569_12/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/id/c-p/HI569_12/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.id/id/c-p/HI575_12/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.id/id/c-p/HI575_12/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "vi_VN": {
+      "locale": "vi_VN",
+      "country": "Vietnam",
+      "code": "VN",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.vn",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/vn/vi",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.vn/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.vn/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.vn/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.vn/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.vn/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.vn/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.vn/c-p/10003090/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.vn/c-p/10003090/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.vn/c-p/21000403/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.vn/c-p/21000403/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "th_TH": {
+      "locale": "th_TH",
+      "country": "Thailand",
+      "code": "TH",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.th",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/th/th",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.th/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.th/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.th/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.th/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.th/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.th/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.th/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.th/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.th/c-p/HI205_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.th/c-p/HI205_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_IN": {
+      "locale": "en_IN",
+      "country": "India",
+      "code": "IN",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.in",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/in/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.in/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.in/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.in/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.in/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.in/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.in/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.in/c-p/HI205_01/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.in/c-p/HI205_01/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.in/c-p/21000403/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.in/c-p/21000403/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ar_MA": {
+      "locale": "ar_MA",
+      "country": "Morocco",
+      "code": "MA",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.ma",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ma/ar",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.ma/c-m-ho/cafe",
+          "status": 200,
+          "finalUrl": "https://www.philips.ma/c-m-ho/cafe/all",
+          "hops": 1,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ma/c-m-ho/cuisson/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ma/c-m-ho/cuisson/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ma/c-m-ho/repassage/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ma/c-m-ho/repassage/latest",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ar_EG": {
+      "locale": "ar_EG",
+      "country": "Egypt",
+      "code": "EG",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.eg",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/eg/ar",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.eg/ar/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.eg/ar/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.eg/ar/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.eg/ar/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.eg/ar/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.eg/ar/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.eg/ar/c-p/NA555_09/5000-series",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.eg/ar/c-p/NA555_09/5000-series",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.eg/ar/c-p/DST2010_40/2000-series",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.eg/ar/c-p/DST2010_40/2000-series",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ar_IQ": {
+      "locale": "ar_IQ",
+      "country": "Iraq",
+      "code": "IQ",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.iq",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/iq/ar",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": false,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.iq/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.iq/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.iq/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.iq/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.iq/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.iq/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.iq/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.iq/c-p/HI515_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.iq/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.iq/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_GH": {
+      "locale": "en_GH",
+      "country": "Ghana",
+      "code": "GH",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.gh",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/gh/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.gh/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.gh/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.gh/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.gh/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.gh/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.gh/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.gh/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.gh/c-p/HI515_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.gh/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.gh/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ar_OM": {
+      "locale": "ar_OM",
+      "country": "Oman",
+      "code": "OM",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.om",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/om/ar",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.om/ar/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.om/ar/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.om/ar/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.om/ar/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.om/ar/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.om/ar/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.om/ar/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.om/ar/c-p/HI515_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.om/ar/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.om/ar/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ar_JO": {
+      "locale": "ar_JO",
+      "country": "Jordan",
+      "code": "JO",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.jo",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/jo/ar",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.jo/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.jo/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.jo/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.jo/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.jo/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.jo/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.jo/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.jo/c-p/HI515_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.jo/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.jo/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ar_QA": {
+      "locale": "ar_QA",
+      "country": "Qatar",
+      "code": "QA",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.qa",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/qa/ar",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.qa/ar/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.qa/ar/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.qa/ar/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.qa/ar/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.qa/ar/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.qa/ar/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.qa/ar/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.qa/ar/c-p/HI515_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.qa/ar/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.qa/ar/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ar_LB": {
+      "locale": "ar_LB",
+      "country": "Lebanon",
+      "code": "LB",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.lb",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/lb/ar",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.lb/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.lb/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.lb/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.lb/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.lb/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.lb/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.lb/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.lb/c-p/HI515_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.lb/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.lb/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "ar_BH": {
+      "locale": "ar_BH",
+      "country": "Bahrain",
+      "code": "BH",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.bh",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/bh/ar",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.bh/ar/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.bh/ar/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.bh/ar/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.bh/ar/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.bh/ar/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.bh/ar/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.bh/ar/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.bh/ar/c-p/HI515_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.bh/ar/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.bh/ar/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_KE": {
+      "locale": "en_KE",
+      "country": "Kenya",
+      "code": "KE",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.co.ke",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ke/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.co.ke/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.ke/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.ke/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.ke/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.ke/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.ke/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.ke/en/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.ke/c-p/HI515_02/-",
+          "hops": 1,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.co.ke/en/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.co.ke/c-p/HI216_02/-",
+          "hops": 1,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "zh_CN": {
+      "locale": "zh_CN",
+      "country": "China",
+      "code": "CN",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.cn",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/cn/zh",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.cn/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.cn/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.cn/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.cn/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.cn/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.cn/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.cn/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.cn/c-p/HI216_02/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.cn/c-p/10002683/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.cn/c-p/10002683/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_HK": {
+      "locale": "en_HK",
+      "country": "Hong Kong",
+      "code": "HK",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.hk",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/hk/en",
+        "sitemapEntries": null,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": false,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.hk/en/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/en/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.hk/en/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/en/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.hk/en/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/en/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.hk/en/c-p/HI418_20/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/en/c-p/HI418_20/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.hk/en/c-p/HI226_22/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/en/c-p/HI226_22/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "zh_HK": {
+      "locale": "zh_HK",
+      "country": "Hong Kong",
+      "code": "HK",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.hk",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/hk/zh",
+        "sitemapEntries": null,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": false,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.hk/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.hk/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.hk/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.hk/c-p/HI418_20/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/c-p/HI418_20/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.hk/c-p/HI226_22/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.hk/c-p/HI226_22/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "zh_TW": {
+      "locale": "zh_TW",
+      "country": "Taiwan",
+      "code": "TW",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.com.tw",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/tw/zh",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.com.tw/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.tw/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.tw/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.tw/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.tw/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.tw/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.tw/c-p/HI478_00/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.tw/c-p/HI478_00/-",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.com.tw/c-p/HI575_12/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.com.tw/c-p/HI575_12/-",
+          "hops": 0,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "en_NG": {
+      "locale": "en_NG",
+      "country": "Nigeria",
+      "code": "NG",
+      "platform": "Philips NextGen",
+      "control": false,
+      "legacyHost": "www.philips.ng",
+      "status": "legacy",
+      "legacyStatus": "legacy",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/ng/en",
+        "sitemapEntries": 0,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": false
+      },
+      "target": null,
+      "probes": [
+        {
+          "url": "https://www.philips.ng/c-m-ho/coffee/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ng/c-m-ho/coffee/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ng/c-m-ho/cooking/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ng/c-m-ho/cooking/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ng/c-m-ho/ironing/latest",
+          "status": 200,
+          "finalUrl": "https://www.philips.ng/c-m-ho/ironing/latest",
+          "hops": 0,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ng/en/c-p/HI515_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.ng/c-p/HI515_02/-",
+          "hops": 1,
+          "kind": "legacy"
+        },
+        {
+          "url": "https://www.philips.ng/en/c-p/HI216_02/-",
+          "status": 200,
+          "finalUrl": "https://www.philips.ng/c-p/HI216_02/-",
+          "hops": 1,
+          "kind": "legacy"
+        }
+      ]
+    },
+    "nl_NL": {
+      "locale": "nl_NL",
+      "country": "Netherlands",
+      "code": "NL",
+      "platform": "Versuni",
+      "control": true,
+      "legacyHost": "www.philips.nl",
+      "status": "migrated",
+      "legacyStatus": "migrated",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/nl/nl",
+        "sitemapEntries": 10,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": true
+      },
+      "target": "https://www.home-appliances.philips/nl/nl/u/kitchen-appliances/airfryers",
+      "probes": [
+        {
+          "url": "https://www.philips.nl/c-m-ho/koken/airfryer",
+          "status": 200,
+          "finalUrl": "https://www.home-appliances.philips/nl/nl/u/kitchen-appliances/airfryers",
+          "hops": 1,
+          "kind": "new"
+        },
+        {
+          "url": "https://www.philips.nl/c-m-ho/stofzuigers-en-dweilen/latest",
+          "status": 200,
+          "finalUrl": "https://www.home-appliances.philips/nl/nl/u/floor-care-vacuums-mops",
+          "hops": 1,
+          "kind": "new"
+        },
+        {
+          "url": "https://www.philips.nl/c-p/HD9285_93",
+          "status": 200,
+          "finalUrl": "https://www.home-appliances.philips/nl/nl/u/kitchen-appliances",
+          "hops": 1,
+          "kind": "new"
+        }
+      ]
+    },
+    "cs_CZ": {
+      "locale": "cs_CZ",
+      "country": "Czech Republic",
+      "code": "CZ",
+      "platform": "Versuni",
+      "control": true,
+      "legacyHost": "www.philips.cz",
+      "status": "migrated",
+      "legacyStatus": "migrated",
+      "checkError": false,
+      "newDomain": {
+        "root": "https://www.home-appliances.philips/cz/cs",
+        "sitemapEntries": 7,
+        "robotsDisallowed": false,
+        "robotsSitemapListed": true,
+        "live": true
+      },
+      "target": "https://www.home-appliances.philips/cz/cs/kitchen-life-products/cooking/airfryers/c/AIRFRYERS_SU",
+      "probes": [
+        {
+          "url": "https://www.philips.cz/c-m-ho/vareni/horkovzdusna-friteza-airfryer",
+          "status": 200,
+          "finalUrl": "https://www.home-appliances.philips/cz/cs/kitchen-life-products/cooking/airfryers/c/AIRFRYERS_SU",
+          "hops": 1,
+          "kind": "new"
+        },
+        {
+          "url": "https://www.philips.cz/c-m-ho/kava/automaticke-kavovary/latest",
+          "status": 200,
+          "finalUrl": "https://www.home-appliances.philips/cz/cs/kitchen-life-products/coffee/philips-full-automatoc-espresso/c/PHILIPS_FULL_AUTOMATIC_ESPRESSO_SU",
+          "hops": 1,
+          "kind": "new"
+        },
+        {
+          "url": "https://www.philips.cz/c-m-ho/zehleni/latest",
+          "status": 200,
+          "finalUrl": "https://www.home-appliances.philips/cz/cs/home-life-products/ironing-accessories/garment-care-ironing-accessories/c/GARMENT_CARE_ACCESSORIES_SU",
+          "hops": 1,
+          "kind": "new"
+        },
+        {
+          "url": "https://www.philips.cz/c-m-ho/vysavace-a-mopy/latest",
+          "status": 200,
+          "finalUrl": "https://www.home-appliances.philips/cz/cs/home-life-products/ironing-accessories/garment-care-ironing-accessories/c/GARMENT_CARE_ACCESSORIES_SU",
+          "hops": 1,
+          "kind": "new"
+        }
+      ]
+    }
+  }
+}

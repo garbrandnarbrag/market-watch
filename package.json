@@ -1,0 +1,14 @@
+{
+  "name": "market-watch",
+  "version": "1.0.0",
+  "description": "Watches Philips home-appliances markets and notifies Teams when a market's legacy URLs start redirecting to home-appliances.philips",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "discover": "node src/discover.mjs",
+    "check": "node src/check.mjs",
+    "notify": "node src/notify.mjs",
+    "watch": "node src/check.mjs && node src/notify.mjs"
+  }
+}

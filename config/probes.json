@@ -1,0 +1,871 @@
+{
+  "ar_BH": {
+    "country": "Bahrain",
+    "code": "BH",
+    "host": "www.philips.com.bh",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 689
+    },
+    "generatedAt": "2026-12-17T10:03:11.356Z",
+    "urls": [
+      "https://www.philips.com.bh/ar/c-m-ho/coffee/latest",
+      "https://www.philips.com.bh/ar/c-m-ho/cooking/latest",
+      "https://www.philips.com.bh/ar/c-m-ho/ironing/latest",
+      "https://www.philips.com.bh/ar/c-p/HI515_02/-",
+      "https://www.philips.com.bh/ar/c-p/HI216_02/-"
+    ]
+  },
+  "ar_EG": {
+    "country": "Egypt",
+    "code": "EG",
+    "host": "www.philips.com.eg",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 98
+    },
+    "generatedAt": "2026-12-17T10:03:04.962Z",
+    "urls": [
+      "https://www.philips.com.eg/ar/c-m-ho/coffee/latest",
+      "https://www.philips.com.eg/ar/c-m-ho/cooking/latest",
+      "https://www.philips.com.eg/ar/c-m-ho/ironing/latest",
+      "https://www.philips.com.eg/ar/c-p/NA555_09/5000-series",
+      "https://www.philips.com.eg/ar/c-p/DST2010_40/2000-series"
+    ]
+  },
+  "ar_IQ": {
+    "country": "Iraq",
+    "code": "IQ",
+    "host": "www.philips.iq",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 634
+    },
+    "generatedAt": "2026-12-17T10:03:06.288Z",
+    "urls": [
+      "https://www.philips.iq/c-m-ho/coffee/latest",
+      "https://www.philips.iq/c-m-ho/cooking/latest",
+      "https://www.philips.iq/c-m-ho/ironing/latest",
+      "https://www.philips.iq/c-p/HI515_02/-",
+      "https://www.philips.iq/c-p/HI216_02/-"
+    ]
+  },
+  "ar_JO": {
+    "country": "Jordan",
+    "code": "JO",
+    "host": "www.philips.jo",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 606
+    },
+    "generatedAt": "2026-12-17T10:03:06.504Z",
+    "urls": [
+      "https://www.philips.jo/c-m-ho/coffee/latest",
+      "https://www.philips.jo/c-m-ho/cooking/latest",
+      "https://www.philips.jo/c-m-ho/ironing/latest",
+      "https://www.philips.jo/c-p/HI515_02/-",
+      "https://www.philips.jo/c-p/HI216_02/-"
+    ]
+  },
+  "ar_LB": {
+    "country": "Lebanon",
+    "code": "LB",
+    "host": "www.philips.com.lb",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 638
+    },
+    "generatedAt": "2026-12-17T10:03:10.617Z",
+    "urls": [
+      "https://www.philips.com.lb/c-m-ho/coffee/latest",
+      "https://www.philips.com.lb/c-m-ho/cooking/latest",
+      "https://www.philips.com.lb/c-m-ho/ironing/latest",
+      "https://www.philips.com.lb/c-p/HI515_02/-",
+      "https://www.philips.com.lb/c-p/HI216_02/-"
+    ]
+  },
+  "ar_MA": {
+    "country": "Morocco",
+    "code": "MA",
+    "host": "www.philips.ma",
+    "control": false,
+    "source": "sitemap+homepage",
+    "found": {
+      "categories": 6,
+      "products": 0
+    },
+    "notes": [
+      "sitemap-B2C-ar_MA-web-index.xml: 404",
+      "sitemap-B2C-ar_MA-products-index.xml: 404"
+    ],
+    "generatedAt": "2026-12-17T10:03:02.914Z",
+    "urls": [
+      "https://www.philips.ma/c-m-ho/cafe",
+      "https://www.philips.ma/c-m-ho/cuisson/latest",
+      "https://www.philips.ma/c-m-ho/repassage/latest"
+    ]
+  },
+  "ar_OM": {
+    "country": "Oman",
+    "code": "OM",
+    "host": "www.philips.com.om",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 671
+    },
+    "generatedAt": "2026-12-17T10:03:06.432Z",
+    "urls": [
+      "https://www.philips.com.om/ar/c-m-ho/coffee/latest",
+      "https://www.philips.com.om/ar/c-m-ho/cooking/latest",
+      "https://www.philips.com.om/ar/c-m-ho/ironing/latest",
+      "https://www.philips.com.om/ar/c-p/HI515_02/-",
+      "https://www.philips.com.om/ar/c-p/HI216_02/-"
+    ]
+  },
+  "ar_QA": {
+    "country": "Qatar",
+    "code": "QA",
+    "host": "www.philips.com.qa",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 694
+    },
+    "generatedAt": "2026-12-17T10:03:08.492Z",
+    "urls": [
+      "https://www.philips.com.qa/ar/c-m-ho/coffee/latest",
+      "https://www.philips.com.qa/ar/c-m-ho/cooking/latest",
+      "https://www.philips.com.qa/ar/c-m-ho/ironing/latest",
+      "https://www.philips.com.qa/ar/c-p/HI515_02/-",
+      "https://www.philips.com.qa/ar/c-p/HI216_02/-"
+    ]
+  },
+  "az_AZ": {
+    "country": "Azerbaijan",
+    "code": "AZ",
+    "host": "www.philips.az",
+    "control": false,
+    "source": "none",
+    "found": {
+      "categories": 0,
+      "products": 0
+    },
+    "notes": [
+      "sitemap-B2C-az_AZ-products-index.xml: 404"
+    ],
+    "generatedAt": "2026-12-17T10:02:32.746Z",
+    "urls": []
+  },
+  "cs_CZ": {
+    "country": "Czech Republic",
+    "code": "CZ",
+    "host": "www.philips.cz",
+    "control": true,
+    "manual": true,
+    "source": "Redirects/02 - Home-Appliances (HomeRun Project)/CZ redirect mapping",
+    "urls": [
+      "https://www.philips.cz/c-m-ho/vareni/horkovzdusna-friteza-airfryer",
+      "https://www.philips.cz/c-m-ho/kava/automaticke-kavovary/latest",
+      "https://www.philips.cz/c-m-ho/zehleni/latest",
+      "https://www.philips.cz/c-m-ho/vysavace-a-mopy/latest"
+    ]
+  },
+  "el_GR": {
+    "country": "Greece",
+    "code": "GR",
+    "host": "www.philips.gr",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 1227
+    },
+    "generatedAt": "2026-12-17T10:02:43.963Z",
+    "urls": [
+      "https://www.philips.gr/c-m-ho/coffee/latest",
+      "https://www.philips.gr/c-m-ho/cooking/latest",
+      "https://www.philips.gr/c-m-ho/ironing/latest",
+      "https://www.philips.gr/c-p/HI418_20/-",
+      "https://www.philips.gr/c-p/HI414_03/-"
+    ]
+  },
+  "en_CA": {
+    "country": "Canada",
+    "code": "CA",
+    "host": "www.philips.ca",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 27,
+      "products": 416
+    },
+    "generatedAt": "2026-12-17T10:02:55.095Z",
+    "urls": [
+      "https://www.philips.ca/c-m-ho/vacuum-cleaners-mops",
+      "https://www.philips.ca/c-m-ho/coffee/latest",
+      "https://www.philips.ca/c-m-ho/cooking/latest",
+      "https://www.philips.ca/c-p/10002684/-",
+      "https://www.philips.ca/c-p/10002745/-"
+    ]
+  },
+  "en_GH": {
+    "country": "Ghana",
+    "code": "GH",
+    "host": "www.philips.com.gh",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 354
+    },
+    "generatedAt": "2026-12-17T10:03:06.336Z",
+    "urls": [
+      "https://www.philips.com.gh/c-m-ho/coffee/latest",
+      "https://www.philips.com.gh/c-m-ho/cooking/latest",
+      "https://www.philips.com.gh/c-m-ho/ironing/latest",
+      "https://www.philips.com.gh/c-p/HI515_02/-",
+      "https://www.philips.com.gh/c-p/HI216_02/-"
+    ]
+  },
+  "en_HK": {
+    "country": "Hong Kong",
+    "code": "HK",
+    "host": "www.philips.com.hk",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 1050
+    },
+    "generatedAt": "2026-12-17T10:03:15.609Z",
+    "urls": [
+      "https://www.philips.com.hk/en/c-m-ho/coffee/latest",
+      "https://www.philips.com.hk/en/c-m-ho/cooking/latest",
+      "https://www.philips.com.hk/en/c-m-ho/ironing/latest",
+      "https://www.philips.com.hk/en/c-p/HI418_20/-",
+      "https://www.philips.com.hk/en/c-p/HI226_22/-"
+    ]
+  },
+  "en_ID": {
+    "country": "Indonesia",
+    "code": "ID",
+    "host": "www.philips.co.id",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 834
+    },
+    "generatedAt": "2026-12-17T10:02:59.848Z",
+    "urls": [
+      "https://www.philips.co.id/c-m-ho/coffee/latest",
+      "https://www.philips.co.id/c-m-ho/cooking/latest",
+      "https://www.philips.co.id/c-m-ho/ironing/latest",
+      "https://www.philips.co.id/c-p/HI518_02/-",
+      "https://www.philips.co.id/c-p/HI569_12/-"
+    ]
+  },
+  "en_IE": {
+    "country": "Ireland",
+    "code": "IE",
+    "host": "www.philips.ie",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 21,
+      "products": 397
+    },
+    "generatedAt": "2026-12-17T10:02:37.302Z",
+    "urls": [
+      "https://www.philips.ie/c-m-ho/coffee/latest",
+      "https://www.philips.ie/c-m-ho/cooking/latest",
+      "https://www.philips.ie/c-m-ho/climate-care/latest",
+      "https://www.philips.ie/c-p/HI444_23/-",
+      "https://www.philips.ie/c-p/HI414_23/-"
+    ]
+  },
+  "en_IN": {
+    "country": "India",
+    "code": "IN",
+    "host": "www.philips.co.in",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 521
+    },
+    "generatedAt": "2026-12-17T10:03:00.859Z",
+    "urls": [
+      "https://www.philips.co.in/c-m-ho/coffee/latest",
+      "https://www.philips.co.in/c-m-ho/cooking/latest",
+      "https://www.philips.co.in/c-m-ho/ironing/latest",
+      "https://www.philips.co.in/c-p/HI205_01/-",
+      "https://www.philips.co.in/c-p/21000403/-"
+    ]
+  },
+  "en_KE": {
+    "country": "Kenya",
+    "code": "KE",
+    "host": "www.philips.co.ke",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 418
+    },
+    "generatedAt": "2026-12-17T10:03:12.913Z",
+    "urls": [
+      "https://www.philips.co.ke/c-m-ho/coffee/latest",
+      "https://www.philips.co.ke/c-m-ho/cooking/latest",
+      "https://www.philips.co.ke/c-m-ho/ironing/latest",
+      "https://www.philips.co.ke/en/c-p/HI515_02/-",
+      "https://www.philips.co.ke/en/c-p/HI216_02/-"
+    ]
+  },
+  "en_MY": {
+    "country": "Malaysia",
+    "code": "MY",
+    "host": "www.philips.com.my",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 956
+    },
+    "generatedAt": "2026-12-17T10:02:49.726Z",
+    "urls": [
+      "https://www.philips.com.my/c-m-ho/coffee/latest",
+      "https://www.philips.com.my/c-m-ho/cooking/latest",
+      "https://www.philips.com.my/c-m-ho/ironing/latest",
+      "https://www.philips.com.my/c-p/HI555_22/-",
+      "https://www.philips.com.my/c-p/HI215_21/-"
+    ]
+  },
+  "en_NG": {
+    "country": "Nigeria",
+    "code": "NG",
+    "host": "www.philips.ng",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 379
+    },
+    "generatedAt": "2026-12-17T10:03:17.923Z",
+    "urls": [
+      "https://www.philips.ng/c-m-ho/coffee/latest",
+      "https://www.philips.ng/c-m-ho/cooking/latest",
+      "https://www.philips.ng/c-m-ho/ironing/latest",
+      "https://www.philips.ng/en/c-p/HI515_02/-",
+      "https://www.philips.ng/en/c-p/HI216_02/-"
+    ]
+  },
+  "en_NZ": {
+    "country": "New Zealand",
+    "code": "NZ",
+    "host": "www.philips.co.nz",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 212,
+      "products": 316
+    },
+    "generatedAt": "2026-12-17T10:02:50.577Z",
+    "urls": [
+      "https://www.philips.co.nz/c-m-ho/coffee/latest",
+      "https://www.philips.co.nz/c-m-ho/cooking/latest",
+      "https://www.philips.co.nz/c-m-ho/ironing/latest",
+      "https://www.philips.co.nz/c-p/HI418_20/-",
+      "https://www.philips.co.nz/c-p/HI558_02/-"
+    ]
+  },
+  "en_PH": {
+    "country": "Philippines",
+    "code": "PH",
+    "host": "www.philips.com.ph",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 754
+    },
+    "generatedAt": "2026-12-17T10:02:55.158Z",
+    "urls": [
+      "https://www.philips.com.ph/c-m-ho/coffee/latest",
+      "https://www.philips.com.ph/c-m-ho/cooking/latest",
+      "https://www.philips.com.ph/c-m-ho/ironing/latest",
+      "https://www.philips.com.ph/c-p/HI569_12/-",
+      "https://www.philips.com.ph/c-p/HI575_12/-"
+    ]
+  },
+  "en_PK": {
+    "country": "Pakistan",
+    "code": "PK",
+    "host": "www.philips.com.pk",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 531
+    },
+    "generatedAt": "2026-12-17T10:02:55.234Z",
+    "urls": [
+      "https://www.philips.com.pk/c-m-ho/coffee/latest",
+      "https://www.philips.com.pk/c-m-ho/cooking/latest",
+      "https://www.philips.com.pk/c-m-ho/ironing/latest",
+      "https://www.philips.com.pk/c-p/HI206_02/-",
+      "https://www.philips.com.pk/c-p/HI216_02/-"
+    ]
+  },
+  "es_AR": {
+    "country": "Argentina",
+    "code": "AR",
+    "host": "www.philips.com.ar",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 478
+    },
+    "generatedAt": "2026-12-17T10:02:38.374Z",
+    "urls": [
+      "https://www.philips.com.ar/c-m-ho/cafe/latest",
+      "https://www.philips.com.ar/c-m-ho/pavas/latest",
+      "https://www.philips.com.ar/c-m-ho/cocina/latest",
+      "https://www.philips.com.ar/c-p/HI216_02/-",
+      "https://www.philips.com.ar/c-p/HI215_01/-"
+    ]
+  },
+  "es_CL": {
+    "country": "Chile",
+    "code": "CL",
+    "host": "www.philips.cl",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 400
+    },
+    "generatedAt": "2026-12-17T10:02:38.369Z",
+    "urls": [
+      "https://www.philips.cl/c-m-ho/cafe/latest",
+      "https://www.philips.cl/c-m-ho/pavas/latest",
+      "https://www.philips.cl/c-m-ho/cocina/latest",
+      "https://www.philips.cl/c-p/HI216_02/-",
+      "https://www.philips.cl/c-p/HI205_01/-"
+    ]
+  },
+  "es_CO": {
+    "country": "Colombia",
+    "code": "CO",
+    "host": "www.philips.com.co",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 32
+    },
+    "generatedAt": "2026-12-17T10:02:43.980Z",
+    "urls": [
+      "https://www.philips.com.co/c-m-ho/cafe/latest",
+      "https://www.philips.com.co/c-m-ho/cocina/latest",
+      "https://www.philips.com.co/c-m-ho/planchado/latest",
+      "https://www.philips.com.co/c-p/10001874/-",
+      "https://www.philips.com.co/c-p/10001872/-"
+    ]
+  },
+  "es_MX": {
+    "country": "Mexico",
+    "code": "MX",
+    "host": "www.philips.com.mx",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 94
+    },
+    "generatedAt": "2026-12-17T10:02:38.357Z",
+    "urls": [
+      "https://www.philips.com.mx/c-m-ho/cafe/latest",
+      "https://www.philips.com.mx/c-m-ho/cocina/latest",
+      "https://www.philips.com.mx/c-m-ho/planchado/latest",
+      "https://www.philips.com.mx/c-p/HD7524_16/-",
+      "https://www.philips.com.mx/c-p/HR2054_01/-"
+    ]
+  },
+  "es_PA": {
+    "country": "Panama",
+    "code": "PA",
+    "host": "www.centralamerica.philips.com",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 118
+    },
+    "generatedAt": "2026-12-17T10:02:43.931Z",
+    "urls": [
+      "https://www.centralamerica.philips.com/c-m-ho/cafe/latest",
+      "https://www.centralamerica.philips.com/c-m-ho/cocina/latest",
+      "https://www.centralamerica.philips.com/c-m-ho/planchado/latest",
+      "https://www.centralamerica.philips.com/c-p/HD7444_11/-",
+      "https://www.centralamerica.philips.com/c-p/HR7774_93/-"
+    ]
+  },
+  "es_PE": {
+    "country": "Peru",
+    "code": "PE",
+    "host": "www.philips.com.pe",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 257
+    },
+    "generatedAt": "2026-12-17T10:02:38.436Z",
+    "urls": [
+      "https://www.philips.com.pe/c-m-ho/cafe/latest",
+      "https://www.philips.com.pe/c-m-ho/cocina/latest",
+      "https://www.philips.com.pe/c-m-ho/planchado/latest",
+      "https://www.philips.com.pe/c-p/HI216_02/-",
+      "https://www.philips.com.pe/c-p/HI205_01/-"
+    ]
+  },
+  "es_UY": {
+    "country": "Uruguay",
+    "code": "UY",
+    "host": "www.philips.com.uy",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 297
+    },
+    "generatedAt": "2026-12-17T10:02:43.000Z",
+    "urls": [
+      "https://www.philips.com.uy/c-m-ho/cafe/latest",
+      "https://www.philips.com.uy/c-m-ho/coccion/latest",
+      "https://www.philips.com.uy/c-m-ho/planchado/latest",
+      "https://www.philips.com.uy/c-p/HI216_02/-",
+      "https://www.philips.com.uy/c-p/HI215_01/-"
+    ]
+  },
+  "fr_CA": {
+    "country": "Canada",
+    "code": "CA",
+    "host": "www.philips.ca",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 23,
+      "products": 416
+    },
+    "generatedAt": "2026-12-17T10:02:56.599Z",
+    "urls": [
+      "https://www.philips.ca/fr/c-m-ho/cafe/latest",
+      "https://www.philips.ca/fr/c-m-ho/cuisson/latest",
+      "https://www.philips.ca/fr/c-m-ho/repassage/latest",
+      "https://www.philips.ca/fr/c-p/10002684/-",
+      "https://www.philips.ca/fr/c-p/10002745/-"
+    ]
+  },
+  "he_IL": {
+    "country": "Israel",
+    "code": "IL",
+    "host": "www.philips.co.il",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 28,
+      "products": 257
+    },
+    "generatedAt": "2026-12-17T10:02:45.005Z",
+    "urls": [
+      "https://www.philips.co.il/c-m-ho/coffee/latest",
+      "https://www.philips.co.il/c-m-ho/cooking/latest",
+      "https://www.philips.co.il/c-m-ho/ironing/latest",
+      "https://www.philips.co.il/c-p/HD7538_54/-",
+      "https://www.philips.co.il/c-p/HL5271_21/-"
+    ]
+  },
+  "hy_AM": {
+    "country": "Armenia",
+    "code": "AM",
+    "host": "www.philips.am",
+    "control": false,
+    "source": "none",
+    "found": {
+      "categories": 0,
+      "products": 0
+    },
+    "notes": [
+      "sitemap-B2C-hy_AM-products-index.xml: 404"
+    ],
+    "generatedAt": "2026-12-17T10:02:32.843Z",
+    "urls": []
+  },
+  "id_ID": {
+    "country": "Indonesia",
+    "code": "ID",
+    "host": "www.philips.co.id",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 825
+    },
+    "generatedAt": "2026-12-17T10:03:01.361Z",
+    "urls": [
+      "https://www.philips.co.id/id/c-m-ho/ac/latest",
+      "https://www.philips.co.id/id/c-m-ho/kopi/latest",
+      "https://www.philips.co.id/id/c-m-ho/ketel/latest",
+      "https://www.philips.co.id/id/c-p/HI569_12/-",
+      "https://www.philips.co.id/id/c-p/HI575_12/-"
+    ]
+  },
+  "ja_JP": {
+    "country": "Japan",
+    "code": "JP",
+    "host": "www.philips.co.jp",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 103
+    },
+    "generatedAt": "2026-12-17T10:02:49.583Z",
+    "urls": [
+      "https://www.philips.co.jp/c-m-ho/coffee/latest",
+      "https://www.philips.co.jp/c-m-ho/cooking/latest",
+      "https://www.philips.co.jp/c-m-ho/ironing/latest",
+      "https://www.philips.co.jp/c-p/10002680/-",
+      "https://www.philips.co.jp/c-p/10000007/-"
+    ]
+  },
+  "ka_GE": {
+    "country": "Georgia",
+    "code": "GE",
+    "host": "www.philips.com.ge",
+    "control": false,
+    "source": "none",
+    "found": {
+      "categories": 0,
+      "products": 0
+    },
+    "notes": [
+      "sitemap-B2C-ka_GE-products-index.xml: 404"
+    ],
+    "generatedAt": "2026-12-17T10:02:32.766Z",
+    "urls": []
+  },
+  "ko_KR": {
+    "country": "South Korea",
+    "code": "KR",
+    "host": "www.philips.co.kr",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 750
+    },
+    "generatedAt": "2026-12-17T10:02:49.557Z",
+    "urls": [
+      "https://www.philips.co.kr/c-m-ho/coffee/latest",
+      "https://www.philips.co.kr/c-m-ho/cooking/latest",
+      "https://www.philips.co.kr/c-m-ho/ironing/latest",
+      "https://www.philips.co.kr/c-p/HR6993_01/-",
+      "https://www.philips.co.kr/c-p/HR6934_01/-"
+    ]
+  },
+  "nl_NL": {
+    "country": "Netherlands",
+    "code": "NL",
+    "host": "www.philips.nl",
+    "control": true,
+    "manual": true,
+    "source": "Redirects/02 - Home-Appliances (HomeRun Project)/NL redirect mapping + live probe",
+    "urls": [
+      "https://www.philips.nl/c-m-ho/koken/airfryer",
+      "https://www.philips.nl/c-m-ho/stofzuigers-en-dweilen/latest",
+      "https://www.philips.nl/c-p/HD9285_93"
+    ]
+  },
+  "pt_BR": {
+    "country": "Brazil",
+    "code": "BR",
+    "host": "www.philips.com.br",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 1215
+    },
+    "generatedAt": "2026-12-17T10:02:38.535Z",
+    "urls": [
+      "https://www.philips.com.br/c-m-ho/cafe/latest",
+      "https://www.philips.com.br/c-m-ho/cofres/latest",
+      "https://www.philips.com.br/c-m-ho/cozinhar/latest",
+      "https://www.philips.com.br/c-p/10001261/-",
+      "https://www.philips.com.br/c-p/10000243/-"
+    ]
+  },
+  "pt_PT": {
+    "country": "Portugal",
+    "code": "PT",
+    "host": "www.philips.pt",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 1274
+    },
+    "generatedAt": "2026-12-17T10:02:44.134Z",
+    "urls": [
+      "https://www.philips.pt/c-m-ho/cafe/latest",
+      "https://www.philips.pt/c-m-ho/jarros/latest",
+      "https://www.philips.pt/c-m-ho/cofres/latest",
+      "https://www.philips.pt/c-p/HI468_10/-",
+      "https://www.philips.pt/c-p/HI414_03/-"
+    ]
+  },
+  "ru_KZ": {
+    "country": "Kazakhstan",
+    "code": "KZ",
+    "host": "www.kz.philips.com",
+    "control": false,
+    "source": "none",
+    "found": {
+      "categories": 0,
+      "products": 0
+    },
+    "notes": [
+      "sitemap-B2C-ru_KZ-products-index.xml: 404"
+    ],
+    "generatedAt": "2026-12-17T10:02:32.796Z",
+    "urls": []
+  },
+  "ru_UZ": {
+    "country": "Uzbekistan",
+    "code": "UZ",
+    "host": "www.philips.uz",
+    "control": false,
+    "source": "none",
+    "found": {
+      "categories": 0,
+      "products": 0
+    },
+    "notes": [
+      "sitemap-B2C-ru_UZ-products-index.xml: 404"
+    ],
+    "generatedAt": "2026-12-17T10:02:32.759Z",
+    "urls": []
+  },
+  "th_TH": {
+    "country": "Thailand",
+    "code": "TH",
+    "host": "www.philips.co.th",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 913
+    },
+    "generatedAt": "2026-12-17T10:03:00.729Z",
+    "urls": [
+      "https://www.philips.co.th/c-m-ho/coffee/latest",
+      "https://www.philips.co.th/c-m-ho/cooking/latest",
+      "https://www.philips.co.th/c-m-ho/ironing/latest",
+      "https://www.philips.co.th/c-p/HI216_02/-",
+      "https://www.philips.co.th/c-p/HI205_01/-"
+    ]
+  },
+  "vi_VN": {
+    "country": "Vietnam",
+    "code": "VN",
+    "host": "www.philips.com.vn",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 429
+    },
+    "generatedAt": "2026-12-17T10:03:00.661Z",
+    "urls": [
+      "https://www.philips.com.vn/c-m-ho/coffee/latest",
+      "https://www.philips.com.vn/c-m-ho/cooking/latest",
+      "https://www.philips.com.vn/c-m-ho/ironing/latest",
+      "https://www.philips.com.vn/c-p/10003090/-",
+      "https://www.philips.com.vn/c-p/21000403/-"
+    ]
+  },
+  "zh_CN": {
+    "country": "China",
+    "code": "CN",
+    "host": "www.philips.com.cn",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 2869
+    },
+    "generatedAt": "2026-12-17T10:03:12.054Z",
+    "urls": [
+      "https://www.philips.com.cn/c-m-ho/coffee/latest",
+      "https://www.philips.com.cn/c-m-ho/cooking/latest",
+      "https://www.philips.com.cn/c-m-ho/ironing/latest",
+      "https://www.philips.com.cn/c-p/HI216_02/-",
+      "https://www.philips.com.cn/c-p/10002683/-"
+    ]
+  },
+  "zh_HK": {
+    "country": "Hong Kong",
+    "code": "HK",
+    "host": "www.philips.com.hk",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 1056
+    },
+    "generatedAt": "2026-12-17T10:03:18.113Z",
+    "urls": [
+      "https://www.philips.com.hk/c-m-ho/coffee/latest",
+      "https://www.philips.com.hk/c-m-ho/cooking/latest",
+      "https://www.philips.com.hk/c-m-ho/ironing/latest",
+      "https://www.philips.com.hk/c-p/HI418_20/-",
+      "https://www.philips.com.hk/c-p/HI226_22/-"
+    ]
+  },
+  "zh_TW": {
+    "country": "Taiwan",
+    "code": "TW",
+    "host": "www.philips.com.tw",
+    "control": false,
+    "source": "sitemap",
+    "found": {
+      "categories": 211,
+      "products": 842
+    },
+    "generatedAt": "2026-12-17T10:03:16.319Z",
+    "urls": [
+      "https://www.philips.com.tw/c-m-ho/coffee/latest",
+      "https://www.philips.com.tw/c-m-ho/cooking/latest",
+      "https://www.philips.com.tw/c-m-ho/ironing/latest",
+      "https://www.philips.com.tw/c-p/HI478_00/-",
+      "https://www.philips.com.tw/c-p/HI575_12/-"
+    ]
+  }
+}

@@ -1,7 +1,8 @@
 # market-watch
 
-Sends an email (and optionally a Teams message) when a Philips home-appliances market moves to
-`https://www.home-appliances.philips`.
+Opens a GitHub issue when a Philips home-appliances market moves to
+`https://www.home-appliances.philips`. GitHub emails the issue to the repo owner (assignee)
+and to anyone who **watches** this repo. Email over SMTP and Teams are optional extra channels.
 
 ## Scope
 
@@ -33,28 +34,20 @@ status and the report flags the error. No notification goes out.
 - `src/sheet.mjs`: loads and filters the Countries sheet (`node src/sheet.mjs` prints the scope)
 - `src/discover.mjs`: builds `config/probes.json` from the sitemaps. Run it when markets change or probes go stale. Entries marked `"manual": true` are kept.
 - `src/check.mjs`: resolves the probes and writes `state/latest.json`, `state/changes.json` and **`reports/latest.md` (the inventory)**
-- `src/notify.mjs`: turns the changes into an email (`out/email.html` plus a subject, which the workflow sends over SMTP) and, if `TEAMS_WEBHOOK_URL` is set, a Teams Adaptive Card. A Teams failure is only a warning.
-- `.github/workflows/watch.yml`: runs daily at 06:00 UTC and on manual dispatch. It commits `state/` only when something changed, so the git history records when each market flipped.
+- `src/notify.mjs`: turns the changes into a GitHub issue body (`out/issue.md`; labels `migrated`, `regression`, `early-warning`, `watcher-health`), an email (`out/email.html`, sent only when SMTP secrets exist) and, if `TEAMS_WEBHOOK_URL` is set, a Teams card (a failure there is only a warning).
+- `.github/workflows/watch.yml`: runs hourly (at :17) and on manual dispatch. It commits `state/` only when something changed, so the git history records when each market flipped.
 
 No npm dependencies. Requires Node 20 or later.
 
 ## Setup
 
-Add these repo secrets (Settings → Secrets and variables → Actions):
-
-| Secret | Example |
-|---|---|
-| `SMTP_SERVER` | `smtp.gmail.com` / `smtp.office365.com` / `smtp.sendgrid.net` |
-| `SMTP_PORT` | `465` (SSL) or `587` (STARTTLS) |
-| `SMTP_USERNAME`, `SMTP_PASSWORD` | the mailbox login or app password, or an API key |
-| `MAIL_TO` | comma-separated recipients |
-| `MAIL_FROM` | optional; defaults to `SMTP_USERNAME` |
-| `TEAMS_WEBHOOK_URL` | optional Teams Workflows webhook |
-
-Then go to Actions → market-watch → Run workflow and tick *test_notification*. A test email should arrive.
+- **Who gets notified:** the repo owner is assigned to every issue. Anyone else needs read access to this private repo and must choose **Watch → All activity** (or **Custom → Issues**). They also need email notifications switched on in their GitHub settings.
+- **Test:** go to Actions → market-watch → Run workflow and tick *test_notification*. This opens an issue labelled `test`, which you can close.
+- **Optional email over SMTP:** add the secrets `SMTP_SERVER`, `SMTP_PORT` (465 or 587), `SMTP_USERNAME`, `SMTP_PASSWORD` and `MAIL_TO` (comma-separated), plus `MAIL_FROM` if you want a different sender. The email step is skipped while `SMTP_SERVER` is unset.
+- **Optional Teams:** the secret `TEAMS_WEBHOOK_URL` holds a Teams Workflows webhook. It is currently blocked by the organisation's data policy.
 
 ## Local use
 
     node src/discover.mjs          # (re)build probes
     node src/check.mjs             # check + write report
-    node src/notify.mjs            # writes out/email.html (+ Teams if TEAMS_WEBHOOK_URL is set)
+    node src/notify.mjs            # writes out/issue.md + out/email.html (+ Teams if TEAMS_WEBHOOK_URL is set)

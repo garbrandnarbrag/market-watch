@@ -2,7 +2,7 @@ name: market-watch
 
 on:
   schedule:
-    - cron: '0 6 * * *'   # daily 06:00 UTC
+    - cron: '17 * * * *'   # hourly (at :17, away from the top-of-hour rush on Actions)
   workflow_dispatch:
     inputs:
       test_notification:
@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: market-watch
@@ -39,6 +40,23 @@ jobs:
         env:
           TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
         run: node src/notify.mjs ${{ inputs.test_notification && '--test' || '' }}
+
+      - name: Open GitHub issue
+        if: ${{ steps.notify.outputs.send == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SUBJECT: ${{ steps.notify.outputs.subject }}
+          LABELS: ${{ steps.notify.outputs.labels }}
+        run: |
+          # Labels are created on first use; colours: green, red, yellow, grey, blue.
+          gh label create migrated       --color 2da44e --description 'Market moved to home-appliances.philips' 2>/dev/null || true
+          gh label create regression     --color d73a4a --description 'Market went back from migrated'          2>/dev/null || true
+          gh label create early-warning  --color fbca04 --description 'New-domain sitemap/robots changed'         2>/dev/null || true
+          gh label create watcher-health --color 6e7781 --description 'Control market changed: check detection' 2>/dev/null || true
+          gh label create test           --color 0969da --description 'Test notification'                         2>/dev/null || true
+          args=(--title "$SUBJECT" --body-file out/issue.md --assignee "$GITHUB_REPOSITORY_OWNER")
+          [ -n "$LABELS" ] && args+=(--label "$LABELS")
+          gh issue create "${args[@]}"
 
       - name: Send email
         if: ${{ steps.notify.outputs.send == 'true' && env.HAS_SMTP == 'true' }}

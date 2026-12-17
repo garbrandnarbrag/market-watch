@@ -1,5 +1,7 @@
 // Turns state/changes.json into a notification.
-//  - Email (primary): writes out/email.html and, on GitHub Actions, sets the step
+//  - GitHub issue (primary): writes out/issue.md + step outputs subject/labels; the
+//    workflow opens the issue and GitHub emails repo watchers and assignees.
+//  - Email (optional): writes out/email.html and, on GitHub Actions, sets the step
 //    outputs send=true + subject; the workflow's send-mail step delivers it over SMTP.
 //  - Teams (optional): posts an Adaptive Card when TEAMS_WEBHOOK_URL is set.
 //
@@ -79,6 +81,28 @@ if (process.env.GITHUB_OUTPUT) {
   await appendFile(process.env.GITHUB_OUTPUT, `send=true\nsubject=${subject.replace(/\n/g, ' ')}\n`);
 }
 console.log(`Email prepared: "${subject}" (${facts.length} item(s)) → out/email.html`);
+
+// ---- GitHub issue body (the workflow opens the issue; GitHub emails watchers/assignees) ----
+const issue = [
+  `**${title}**`,
+  '',
+  `Market watch run ${generatedAt}${isTest ? ' — **test notification, safe to close**' : ''}`,
+  '',
+  ...facts.map((f) => `- ${f}`),
+  '',
+  [REPORT_URL && `[Full inventory](${REPORT_URL})`, RUN_URL && `[Run log](${RUN_URL})`].filter(Boolean).join(' · '),
+  '',
+  '<sub>Opened by market-watch. Scope: Countries sheet, Experience = Catalog + Care. Close this issue once handled.</sub>',
+].join('\n');
+await writeFile(`${ROOT}out/issue.md`, issue + '\n');
+const kinds = new Set();
+if (migrated.length) kinds.add('migrated');
+if (market.some((c) => c.kind === 'status' && c.regression)) kinds.add('regression');
+if (market.some((c) => c.kind === 'new-domain')) kinds.add('early-warning');
+if (health.length) kinds.add('watcher-health');
+if (isTest) kinds.add('test');
+if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `labels=${[...kinds].join(',')}\n`);
+console.log(`Issue body prepared → out/issue.md (labels: ${[...kinds].join(', ') || 'none'})`);
 
 // ---- Teams (optional) ----
 if (!WEBHOOK) {
